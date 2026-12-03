@@ -1,5 +1,7 @@
 # APDO DOOM — independent firmware
 
+> Part of the [APDO DOOM series](https://pd240lab.com/apdo-doom/km003c/) — DOOM on USB testers, by [PD240 Lab](https://pd240lab.com).
+
 [日本語](README.ja.md)
 
 This project complies with **EPR (Extended Pixel Range)**. Under intense combat,
